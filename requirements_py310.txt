@@ -1,0 +1,7 @@
+torch
+torchvision
+fastai==1.0.61
+deoldify
+flask==3.0.0
+pillow==10.1.0
+werkzeug==3.0.1
